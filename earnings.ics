@@ -1,0 +1,167 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//coverage-widgets//earnings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Coverage earnings
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:STANDARD
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:mgy-q42026-release@coverage-widgets
+DTSTAMP:20261217T204657Z
+LAST-MODIFIED:20261217T204657Z
+DTSTART;TZID=America/New_York:20270204T161500
+DTEND;TZID=America/New_York:20270204T164500
+SUMMARY:MGY Q4 2026 earnings (after close\, est.)
+DESCRIPTION:Magnolia Oil & Gas\nStatus: Estimated\nSource: Zacks/MarketBeat\; prior-year pattern\nNote: 2026 quarters ran ~1 week later than 2025\; risk of Feb 10-17\nUpdated: 2026-12-17
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ar-q42026-release@coverage-widgets
+DTSTAMP:20261217T204657Z
+LAST-MODIFIED:20261217T204657Z
+DTSTART;TZID=America/New_York:20270210T161500
+DTEND;TZID=America/New_York:20270210T164500
+SUMMARY:AR Q4 2026 earnings (after close\, est.)
+DESCRIPTION:Antero Resources\nStatus: Estimated\nSource: Zacks/MarketBeat\; prior-year pattern\nUpdated: 2026-12-17
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:crk-q42026-release@coverage-widgets
+DTSTAMP:20261217T204657Z
+LAST-MODIFIED:20261217T204657Z
+DTSTART;TZID=America/New_York:20270210T161500
+DTEND;TZID=America/New_York:20270210T164500
+SUMMARY:CRK Q4 2026 earnings (after close\, est.)
+DESCRIPTION:Comstock Resources\nStatus: Estimated\nSource: Zacks/MarketBeat\; prior-year pattern\nUpdated: 2026-12-17
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tbn-q42026-release@coverage-widgets
+DTSTAMP:20261217T204657Z
+LAST-MODIFIED:20261217T204657Z
+DTSTART;TZID=America/New_York:20270210T161500
+DTEND;TZID=America/New_York:20270210T164500
+SUMMARY:TBN Q4 2026 earnings (after close\, est.)
+DESCRIPTION:Tamboran Resources\nStatus: Estimated\nSource: Zacks/MarketBeat\; prior-year pattern\nNote: Fiscal Q2 FY27 (Dec quarter)\; webcast ~5pm ET same day\nUpdated: 2026-12-17
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vnom-q42026-release@coverage-widgets
+DTSTAMP:20261217T204657Z
+LAST-MODIFIED:20261217T204657Z
+DTSTART;TZID=America/New_York:20270222T161500
+DTEND;TZID=America/New_York:20270222T164500
+SUMMARY:VNOM Q4 2026 earnings (after close\, est.)
+DESCRIPTION:Viper Energy\nStatus: Estimated\nSource: Zacks/MarketBeat\; prior-year pattern\nNote: Usually reports with Diamondback\nUpdated: 2026-12-17
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mtdr-q42026-release@coverage-widgets
+DTSTAMP:20261217T204657Z
+LAST-MODIFIED:20261217T204657Z
+DTSTART;TZID=America/New_York:20270223T161500
+DTEND;TZID=America/New_York:20270223T164500
+SUMMARY:MTDR Q4 2026 earnings (after close\, est.)
+DESCRIPTION:Matador Resources\nStatus: Estimated\nSource: Zacks/MarketBeat\; prior-year pattern\nNote: 2026 quarters ran ~2 weeks later than 2025\; risk of week of Mar 1\nUpdated: 2026-12-17
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rrc-q42026-release@coverage-widgets
+DTSTAMP:20261217T204657Z
+LAST-MODIFIED:20261217T204657Z
+DTSTART;TZID=America/New_York:20270223T161500
+DTEND;TZID=America/New_York:20270223T164500
+SUMMARY:RRC Q4 2026 earnings (after close\, est.)
+DESCRIPTION:Range Resources\nStatus: Estimated\nSource: Zacks/MarketBeat\; prior-year pattern\nUpdated: 2026-12-17
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:talo-q42026-release@coverage-widgets
+DTSTAMP:20261217T204657Z
+LAST-MODIFIED:20261217T204657Z
+DTSTART;TZID=America/New_York:20270223T161500
+DTEND;TZID=America/New_York:20270223T164500
+SUMMARY:TALO Q4 2026 earnings (after close\, est.)
+DESCRIPTION:Talos Energy\nStatus: Estimated\nSource: Zacks/MarketBeat\; prior-year pattern\nUpdated: 2026-12-17
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pr-q42026-release@coverage-widgets
+DTSTAMP:20261217T204657Z
+LAST-MODIFIED:20261217T204657Z
+DTSTART;TZID=America/New_York:20270224T161500
+DTEND;TZID=America/New_York:20270224T164500
+SUMMARY:PR Q4 2026 earnings (after close\, est.)
+DESCRIPTION:Permian Resources\nStatus: Estimated\nSource: Zacks/MarketBeat\; prior-year pattern\nUpdated: 2026-12-17
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chrd-q42026-release@coverage-widgets
+DTSTAMP:20261217T204657Z
+LAST-MODIFIED:20261217T204657Z
+DTSTART;TZID=America/New_York:20270224T161500
+DTEND;TZID=America/New_York:20270224T164500
+SUMMARY:CHRD Q4 2026 earnings (after close\, est.)
+DESCRIPTION:Chord Energy\nStatus: Estimated\nSource: Zacks/MarketBeat\; prior-year pattern\nUpdated: 2026-12-17
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nog-q42026-release@coverage-widgets
+DTSTAMP:20261217T204657Z
+LAST-MODIFIED:20261217T204657Z
+DTSTART;TZID=America/New_York:20270225T161500
+DTEND;TZID=America/New_York:20270225T164500
+SUMMARY:NOG Q4 2026 earnings (after close\, est.)
+DESCRIPTION:Northern Oil and Gas\nStatus: Estimated\nSource: MarketBeat\; NOG moved to Thu releases in Q2/Q3 2026\nNote: Call likely Fri Feb 26\nUpdated: 2026-12-17
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:krp-q42026-release@coverage-widgets
+DTSTAMP:20261217T204657Z
+LAST-MODIFIED:20261217T204657Z
+DTSTART;TZID=America/New_York:20270225T070000
+DTEND;TZID=America/New_York:20270225T073000
+SUMMARY:KRP Q4 2026 earnings (before open\, est.)
+DESCRIPTION:Kimbell Royalty Partners\nStatus: Estimated\nSource: Zacks/MarketBeat\; prior-year pattern\nNote: Same-day call\nUpdated: 2026-12-17
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dec-q42026-release@coverage-widgets
+DTSTAMP:20261217T204657Z
+LAST-MODIFIED:20261217T204657Z
+DTSTART;TZID=America/New_York:20270225T161500
+DTEND;TZID=America/New_York:20270225T164500
+SUMMARY:DEC Q4 2026 earnings (after close\, est.)
+DESCRIPTION:Diversified Energy\nStatus: Estimated\nSource: Zacks/MarketBeat\; prior-year pattern\nNote: Q4 with full-year results\nUpdated: 2026-12-17
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:inr-q42026-release@coverage-widgets
+DTSTAMP:20261217T204657Z
+LAST-MODIFIED:20261217T204657Z
+DTSTART;TZID=America/New_York:20270309T161500
+DTEND;TZID=America/New_York:20270309T164500
+SUMMARY:INR Q4 2026 earnings (after close\, est.)
+DESCRIPTION:Infinity Natural Resources\nStatus: Estimated\nSource: Zacks\; prior-year pattern (no MarketBeat estimate)\nUpdated: 2026-12-17
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
